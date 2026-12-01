@@ -2,7 +2,7 @@
    Clicking any [data-contact-open] element opens the popup. Submitting the form
    opens WhatsApp with the visitor's message pre-filled for the number in
    data-wa-number. Without <dialog> support (or JS) the triggers still fall back to
-   their href (#contact, or WhatsApp for the footer number). */
+   their href (#contact). The footer phone number links straight to WhatsApp. */
 (function () {
   'use strict';
 
